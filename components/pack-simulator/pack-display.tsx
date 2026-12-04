@@ -401,7 +401,7 @@ export function PackDisplay({ packs, onFlippedCardsChange, autoFlipCommon }: Pac
                                       const img = e.target as HTMLImageElement;
                                       if (!img.src.includes('scryfall.io')) {
                                         if (card.scryfallId) {
-                                          img.src = buildScryfallImageUrl(card.scryfallId, 'large');
+                                          img.src = buildScryfallImageUrl(card.scryfallId, 'display');
                                         } else {
                                           img.src = '/image/back.png';
                                         }
@@ -458,7 +458,7 @@ export function PackDisplay({ packs, onFlippedCardsChange, autoFlipCommon }: Pac
                                     const img = e.target as HTMLImageElement;
                                     if (!img.src.includes('scryfall.io')) {
                                       if (card.scryfallId) {
-                                        img.src = buildScryfallImageUrl(card.scryfallId, 'large');
+                                        img.src = buildScryfallImageUrl(card.scryfallId, 'display');
                                       } else {
                                         img.src = '/image/back.png';
                                       }

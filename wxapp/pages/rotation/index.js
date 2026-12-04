@@ -1,5 +1,6 @@
 const { dateText, parseDate } = require('../../utils/format');
 const { fetchChineseSetNames } = require('../../utils/api');
+const { normalizeScryfallImageUrl } = require('../../utils/scryfall-images');
 const { loadKeyruneFont } = require('../../utils/font');
 const { getSetIconGlyph } = require('../../data/set-icons');
 const { previewImages } = require('../../utils/wx-actions');
@@ -205,6 +206,7 @@ Page({
     });
     const bans = (rotation.bans || []).map((ban) => ({
       ...ban,
+      card_image_url: normalizeScryfallImageUrl(ban.card_image_url || ''),
       setGlyph: getSetIconGlyph(normalizeSetCode(ban.set_code)),
       imageFailed: false,
     })).filter((ban) => standardSetCodes[normalizeSetCode(ban.set_code)]);

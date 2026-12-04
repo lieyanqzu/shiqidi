@@ -3,7 +3,6 @@ const RETRY_TIMEOUT = 300000;
 const MAX_RETRIES = 2;
 const RETRY_DELAYS = [1000, 2000];
 const SITE_BASE_URL = 'https://shiqidi.lenitatis.com';
-const SCRYFALL_CARD_HOST = 'https://cards.scryfall.io';
 const MTGCH_IMAGE_HOST = 'https://images.mtgch.com';
 
 const DEFAULT_HEADERS = {
@@ -167,10 +166,6 @@ function fetchScryfallCard(id) {
   });
 }
 
-function buildScryfallImageUrl(id, variant = 'large') {
-  return `${SCRYFALL_CARD_HOST}/${variant}/front/${id.slice(0, 1)}/${id.slice(1, 2)}/${id}.jpg`;
-}
-
 function buildMtgchImageUrl(id, variant = 'large') {
   return `${MTGCH_IMAGE_HOST}/zhs/${variant}/front/${id.slice(0, 1)}/${id.slice(1, 2)}/${id}.webp`;
 }
@@ -194,7 +189,6 @@ module.exports = {
   searchMtgchCards,
   fetchStatusSummary,
   fetchScryfallCard,
-  buildScryfallImageUrl,
   buildMtgchImageUrl,
   toSiteUrl,
 };

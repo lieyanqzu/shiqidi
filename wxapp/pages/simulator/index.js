@@ -1,8 +1,5 @@
-const {
-  fetchChineseSetNames,
-  searchMtgchCards,
-  buildScryfallImageUrl,
-} = require('../../utils/api');
+const { fetchChineseSetNames, searchMtgchCards } = require('../../utils/api');
+const { buildScryfallImageUrl, normalizeScryfallImageUrl } = require('../../utils/scryfall-images');
 const { toDisplayError } = require('../../utils/display-error');
 const { loadRemoteDataMap } = require('../../utils/remote-data');
 const { generatePageShareImage } = require('../../utils/share-image');
@@ -406,7 +403,7 @@ Page({
           rarity,
           rarityOrSheet: formatCardRarityOrSheet(rarity, card.sheet),
           scryfallId: info.id,
-          imageUrl: info.image_url || (info.id ? buildScryfallImageUrl(info.id) : ''),
+          imageUrl: normalizeScryfallImageUrl(info.image_url || '') || (info.id ? buildScryfallImageUrl(info.id) : ''),
           fallbackImageUrl: info.image_url && info.id ? buildScryfallImageUrl(info.id) : '',
           imageFailed: false,
         };

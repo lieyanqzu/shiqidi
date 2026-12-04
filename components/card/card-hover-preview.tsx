@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
+import { buildScryfallImageUrl } from '@/lib/card-images';
 import { useCardStore } from '@/lib/store';
 
 interface CardHoverPreviewProps {
@@ -28,9 +29,7 @@ export function CardHoverPreview({
     setImageError(false);
     
     if (chineseCard?.id) {
-      // 使用 Scryfall 图片
-      const url = `https://cards.scryfall.io/normal/front/${chineseCard.id.slice(0, 1)}/${chineseCard.id.slice(1, 2)}/${chineseCard.id}.jpg`;
-      setImageUrl(url);
+      setImageUrl(buildScryfallImageUrl(chineseCard.id));
     } else {
       setImageUrl('');
     }
