@@ -1,6 +1,19 @@
 {
   "sets": [
     {
+      "code": "TRK",
+      "boosters": [
+        {
+          "code": "trk-collector",
+          "name": "聚珍补充包"
+        },
+        {
+          "code": "trk-play",
+          "name": "常规补充包"
+        }
+      ]
+    },
+    {
       "code": "MBC",
       "boosters": [
         {
