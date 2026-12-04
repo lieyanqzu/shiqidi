@@ -180,7 +180,7 @@ export interface DetailedCardData {
 }
 
 // 从Scryfall URL中提取ID
-// 例如: https://cards.scryfall.io/large/front/4/a/4a6976f2-0bd5-449a-8fcf-f5a732ce22c1.jpg?1748705976
+// 例如: https://cards.scryfall.io/display/front/4/a/4a6976f2-0bd5-449a-8fcf-f5a732ce22c1.webp?1748705976
 // 返回: 4a6976f2-0bd5-449a-8fcf-f5a732ce22c1
 export function extractScryfallIdFromUrl(url: string): string | null {
   try {

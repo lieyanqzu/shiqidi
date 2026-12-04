@@ -4,8 +4,11 @@ const {
   fetchCardDetailById,
   fetchFilterMetadata,
   buildMtgchImageUrl,
-  buildScryfallImageUrl,
 } = require('../../utils/api');
+const {
+  buildScryfallImageUrl,
+  normalizeScryfallImageUrl,
+} = require('../../utils/scryfall-images');
 const { percent, number, normalizeCardName, denormalizeCardName } = require('../../utils/format');
 const { parseManaCost, parseColorSymbols, parseManaTextSegments } = require('../../utils/mana');
 const { copyText, showActionMenu, showToast } = require('../../utils/wx-actions');
@@ -571,9 +574,9 @@ Page({
           gnsText: percent(card.never_drawn_win_rate),
           gnsCountText: number(card.never_drawn_game_count, 0),
           imageUrl: id ? buildMtgchImageUrl(id) : '',
-          fallbackImageUrl: id ? buildScryfallImageUrl(id) : card.url,
+          fallbackImageUrl: id ? buildScryfallImageUrl(id) : normalizeScryfallImageUrl(card.url || ''),
           imageFailed: false,
-          artCropImageUrl: id ? buildScryfallImageUrl(id, 'art_crop') : '',
+          artCropImageUrl: id ? buildScryfallImageUrl(id, 'art') : '',
           artCropFailed: false,
           metricText: '',
           grade: '',

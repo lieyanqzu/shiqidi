@@ -84,7 +84,7 @@
         <view class="modal-summary">
           <view wx:if="{{selectedCard.imageUrl && !selectedCard.imageFailed}}" class="modal-image modal-image-frame" bindtap="previewSelectedImage">
             <view wx:if="{{selectedCard.imageLoading}}" class="image-loading">加载中</view>
-            <image wx:if="{{selectedCard.imageUrl && !selectedCard.imageFailed}}" class="modal-image-inner" mode="aspectFit" src="{{selectedCard.imageUrl}}" bindload="handleSelectedImageLoad" binderror="handleSelectedImageError" />
+            <image wx:if="{{selectedCard.imageUrl && !selectedCard.imageFailed}}" class="modal-image-inner" mode="aspectFit" webp src="{{selectedCard.imageUrl}}" bindload="handleSelectedImageLoad" binderror="handleSelectedImageError" />
           </view>
           <view wx:if="{{!selectedCard.imageUrl || selectedCard.imageFailed}}" class="modal-image modal-image-empty">卡图暂不可用</view>
 

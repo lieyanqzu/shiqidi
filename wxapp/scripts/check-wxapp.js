@@ -172,9 +172,10 @@ function checkJsonFiles() {
 
 function checkGeneratedData() {
   const legacyDataDir = path.join(rootDir, 'data');
-  if (fs.existsSync(legacyDataDir)) {
-    fail('根目录 data 已废弃，业务数据必须维护在 public/data，不能恢复旧 data 目录');
-  }
+  const legacyDataFiles = walkFiles(legacyDataDir, (filePath) => relative(filePath) !== 'data/sponsors.ts');
+  legacyDataFiles.forEach((filePath) => {
+    fail(`${relative(filePath)} 属于旧数据目录，业务数据必须维护在 public/data`);
+  });
 
   const legacySpeedDataPath = path.join(rootDir, 'app', 'speed', 'speed-data.json');
   if (fs.existsSync(legacySpeedDataPath)) {

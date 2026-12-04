@@ -1,8 +1,5 @@
-const {
-  toSiteUrl,
-  searchMtgchCards,
-  buildScryfallImageUrl,
-} = require('../../utils/api');
+const { toSiteUrl, searchMtgchCards } = require('../../utils/api');
+const { buildScryfallImageUrl, normalizeScryfallImageUrl } = require('../../utils/scryfall-images');
 const { parseDate } = require('../../utils/format');
 const { parseManaCost, parseManaTextSegments } = require('../../utils/mana');
 const { copyText, previewImages, showInfoModal } = require('../../utils/wx-actions');
@@ -490,8 +487,8 @@ Page({
     return decorateReferenceDisplay({
       ...card,
       rawCard: card.rawCard || card,
-      imageUrl: toSiteUrl(card.image_url_zh || card.image_url_en),
-      fallbackImageUrl: card.image_url_zh && card.image_url_en ? toSiteUrl(card.image_url_en) : '',
+      imageUrl: toSiteUrl(normalizeScryfallImageUrl(card.image_url_zh || card.image_url_en || '')),
+      fallbackImageUrl: card.image_url_zh && card.image_url_en ? toSiteUrl(normalizeScryfallImageUrl(card.image_url_en)) : '',
       imageLoading: !!(card.image_url_zh || card.image_url_en),
       imageFailed: false,
       title,
@@ -585,7 +582,7 @@ Page({
           codeText: ref.key,
           displayName: found.display_name_zh || found.display_name || ref.key,
           url: buildCardDetailUrl(ref),
-          imageUrl: found.image_url || (found.id ? buildScryfallImageUrl(found.id) : ''),
+          imageUrl: normalizeScryfallImageUrl(found.image_url || '') || (found.id ? buildScryfallImageUrl(found.id) : ''),
           fallbackImageUrl: found.image_url && found.id ? buildScryfallImageUrl(found.id) : '',
         } : buildRefFallback(ref.key);
       });

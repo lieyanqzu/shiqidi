@@ -585,91 +585,91 @@
   "bans": [
     {
       "card_name": "科黎钢介刀",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/4/9/490eb213-9ae2-4b45-abec-6f1dfc83792a.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/4/9/490eb213-9ae2-4b45-abec-6f1dfc83792a.webp",
       "set_code": "TDM:103",
       "reason": "因其强度过高、难以有效互动，并对标准赛环境造成了负面影响和扭曲，为了环境多样性而被禁用。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-june-30-2025"
     },
     {
       "card_name": "先父觉醒",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/f/9/f93b725e-2b9c-4830-ac54-b2562afe09bb.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/f/9/f93b725e-2b9c-4830-ac54-b2562afe09bb.webp",
       "set_code": "LCI:1",
       "reason": "因为它促成的蓝白全知全能组合技套牌过于强大和稳定，扭曲了环境，减少了可行的套牌数量。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-june-30-2025"
     },
     {
       "card_name": "怪物狂怒",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/e/e/eef5a0ae-5907-42c9-a097-3f973737e392.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/e/e/eef5a0ae-5907-42c9-a097-3f973737e392.webp",
       "set_code": "WOE:142",
       "reason": "因为它促成了过于强势的组合技式快攻，降低了赛制的基础回合数，并因赋予践踏而削弱了阻挡的作用，导致了不良的游戏体验。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-june-30-2025"
     },
     {
       "card_name": "心火勇士",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/4/8/48ace959-66b2-40c8-9bff-fd7ed9c99a82.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/4/8/48ace959-66b2-40c8-9bff-fd7ed9c99a82.webp",
       "set_code": "BLB:138",
       "reason": "作为红色快攻的关键，其过强的爆发力和韧性给对手施加了巨大压力，迫使环境向早期互动倾斜。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-june-30-2025"
     },
     {
       "card_name": "爬上豆茎",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/2/d/2d5e991f-23b2-4db0-a452-7755125b1fd2.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/2/d/2d5e991f-23b2-4db0-a452-7755125b1fd2.webp",
       "set_code": "WOE:195",
       "reason": "作为慢速套牌顶级的牌张优势来源，难以有效互动，且限制了环境多样性。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-june-30-2025"
     },
     {
       "card_name": "无望梦魇",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/2/c/2c2ee817-9ca9-4f09-bc71-7994c19a9470.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/2/c/2c2ee817-9ca9-4f09-bc71-7994c19a9470.webp",
       "set_code": "WOE:95",
       "reason": "作为自回手套牌的核心，其持续的弃牌模式创造了不良游戏体验，并使对局变得难以逆转。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-june-30-2025"
     },
     {
       "card_name": "一镇难容二虎",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/b/b/bb206e27-da4d-4abe-9d8c-6d18c5f2f52a.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/b/b/bb206e27-da4d-4abe-9d8c-6d18c5f2f52a.webp",
       "set_code": "OTJ:74",
       "reason": "因为它能在推进自身游戏计划的同时与永久物互动，尤其与逐风客才能的配合降低了游戏乐趣。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-june-30-2025"
     },
     {
       "card_name": "比比·奥尼提尔",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/e/c/ecc1027a-8c07-44a0-bdde-fa2844cff694.webp",
       "set_code": "FIN:248",
       "reason": "与阿加莎的灵魂鼎镬搭配所形成的组合技压制了标准赛环境，提升了伊捷套牌的强度与稳定性，影响环境多样性。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-10-2025"
     },
     {
       "card_name": "尖鸣宿敌",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/c/e/ce35e6fb-ff54-44c4-a216-7ddd37f46882.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/c/e/ce35e6fb-ff54-44c4-a216-7ddd37f46882.webp",
       "set_code": "DSK:157",
       "reason": "其强力单卡能力削弱了对快攻红套牌的克制，带来过高胜率，不利于赛制平衡和环境健康。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-10-2025"
     },
     {
       "card_name": "波费的清晰记忆",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/a/f/af5b29b3-974c-4200-8df8-b072c11e1600.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/a/f/af5b29b3-974c-4200-8df8-b072c11e1600.webp",
       "set_code": "MKM:67",
       "reason": "作为牌张优势引擎，几乎无对应手段，助长了顶级套牌强度，抑制了创新和多样性。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-10-2025"
     },
     {
       "card_name": "獾地鼠幼兽",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/3/4/340c5799-4964-44dd-8c48-8f3f3aba5211.webp",
       "set_code": "TLA:167",
       "reason": "作为绿色快攻的核心，其廉价的滚雪球效应迫使套牌必须用低费解立即应对，过度压缩环境曲线。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-august-10-2026"
     },
     {
       "card_name": "逐风客才能",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/a/3/a36e682d-b43d-4e08-bf5b-70d7e924dbe5.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/a/3/a36e682d-b43d-4e08-bf5b-70d7e924dbe5.webp",
       "set_code": "BLB:75",
       "reason": "兼具极快的起手和与回手咒语配合的后期能力，对一费卡牌而言过于全面，使红蓝灵技套牌过于强势。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-august-10-2026"
     },
     {
       "card_name": "奶奶",
-      "card_image_url": "https://cards.scryfall.io/art_crop/front/f/a/fa434b41-e5f7-4989-865a-95db67b05cb1.jpg",
+      "card_image_url": "https://cards.scryfall.io/art/front/f/a/fa434b41-e5f7-4989-865a-95db67b05cb1.webp",
       "set_code": "TLA:54",
       "reason": "作为课程套牌的法术力引擎，它像獾地鼠幼兽一样具有滚雪球效应，对一费卡牌而言提供了过多的后期优势。",
       "announcement_url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-august-10-2026"

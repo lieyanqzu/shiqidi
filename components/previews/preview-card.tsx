@@ -892,7 +892,7 @@ export function PreviewCard({ card, isEnglish, logoCode }: PreviewCardProps) {
                   const img = e.target as HTMLImageElement;
                   if (!img.src.includes('scryfall.io')) {
                     img.src = hoveredCard.scryfallId
-                      ? buildScryfallImageUrl(hoveredCard.scryfallId, 'large')
+                      ? buildScryfallImageUrl(hoveredCard.scryfallId, 'display')
                       : '/image/back.png';
                   }
                 }}

@@ -213,7 +213,7 @@ const CardTooltip: FC<CardTooltipProps> = ({ card, visible, x, y, expansion, isM
     : expansion.toLowerCase()
 
   // 获取卡图URL
-  const cardImageUrl = getCardFullImageUrl(card.url, chineseCard?.id, 'normal');
+  const cardImageUrl = getCardFullImageUrl(card.url, chineseCard?.id, 'grid');
 
   const handleClose = () => {
     onClose?.()
@@ -422,4 +422,4 @@ export default memo(CardTooltip, (prevProps, nextProps) => {
     prevProps.isMobile === nextProps.isMobile;
   
   return shouldNotUpdate;
-}) 
+})

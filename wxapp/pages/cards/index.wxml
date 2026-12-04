@@ -118,7 +118,7 @@
           <view class="grade-card-wrap">
             <block wx:for="{{item.cards}}" wx:key="name" wx:for-item="card" wx:for-index="cardIndex">
               <view class="grade-card" data-source="grade" data-grade="{{item.grade}}" data-index="{{cardIndex}}" bindtap="showCard">
-                <image wx:if="{{card.artCropImageUrl && !card.artCropFailed}}" class="grade-card-art" mode="aspectFill" lazy-load="true" src="{{card.artCropImageUrl}}" data-group-index="{{groupIndex}}" data-card-index="{{cardIndex}}" binderror="handleListArtError" />
+                <image wx:if="{{card.artCropImageUrl && !card.artCropFailed}}" class="grade-card-art" mode="aspectFill" lazy-load="true" webp src="{{card.artCropImageUrl}}" data-group-index="{{groupIndex}}" data-card-index="{{cardIndex}}" binderror="handleListArtError" />
                 <view wx:if="{{card.artCropImageUrl && !card.artCropFailed}}" class="grade-card-art-fade"></view>
                 <view class="grade-card-name">
                   <text class="grade-card-chinese">{{card.chineseName}}</text>

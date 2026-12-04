@@ -47,7 +47,7 @@ export function CardModal({ card, onClose, imageUrl, allCards, onCardChange }: C
       return '/image/back.png';
     }
 
-    return buildScryfallImageUrl(scryfallId, 'large');
+    return buildScryfallImageUrl(scryfallId, 'display');
   }, []);
 
   // 当imageUrl改变时更新currentImageUrl

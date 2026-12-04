@@ -102,7 +102,7 @@
     <view class="section-title">标准禁牌</view>
     <block wx:for="{{bans}}" wx:key="card_name">
       <view class="ban-card">
-        <image wx:if="{{item.card_image_url && !item.imageFailed}}" class="ban-image" mode="aspectFill" src="{{item.card_image_url}}" data-index="{{index}}" data-url="{{item.card_image_url}}" bindtap="previewBanImage" binderror="handleBanImageError" />
+        <image wx:if="{{item.card_image_url && !item.imageFailed}}" class="ban-image" mode="aspectFill" webp src="{{item.card_image_url}}" data-index="{{index}}" data-url="{{item.card_image_url}}" bindtap="previewBanImage" binderror="handleBanImageError" />
         <view wx:if="{{!item.card_image_url || item.imageFailed}}" class="ban-image ban-image-empty">卡图暂不可用</view>
         <view class="ban-main">
           <view class="ban-title-line">
