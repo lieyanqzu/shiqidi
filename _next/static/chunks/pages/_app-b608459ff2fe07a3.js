@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[636],{95986:(_,n,p)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/_app",function(){return p(26315)}])}},_=>{var n=n=>_(_.s=n);_.O(0,[593,792],()=>(n(95986),n(97987))),_N_E=_.O()}]);
