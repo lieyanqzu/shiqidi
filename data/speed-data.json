@@ -110,8 +110,8 @@
   {
     "expansion": "DOM",
     "event_type": "PremierDraft",
-    "average_game_length": 9.796362299281261,
-    "win_rate_on_play": 0.5001647413532522
+    "average_game_length": 9.796256474129923,
+    "win_rate_on_play": 0.5001820762793342
   },
   {
     "expansion": "ELD",
@@ -890,8 +890,8 @@
   {
     "expansion": "WOE",
     "event_type": "PremierDraft",
-    "average_game_length": 8.726198487052752,
-    "win_rate_on_play": 0.5259857144266673
+    "average_game_length": 8.726190219760026,
+    "win_rate_on_play": 0.5260001171979728
   },
   {
     "expansion": "WOE",
@@ -1676,8 +1676,8 @@
   {
     "expansion": "TDM",
     "event_type": "QuickDraft",
-    "average_game_length": 8.619003576433522,
-    "win_rate_on_play": 0.528439789702189
+    "average_game_length": 8.620971459282224,
+    "win_rate_on_play": 0.5282288648752751
   },
   {
     "expansion": "TDM",
@@ -1880,14 +1880,14 @@
   {
     "expansion": "Cube - Powered",
     "event_type": "PremierDraft",
-    "average_game_length": 6.60969989704263,
-    "win_rate_on_play": 0.5437556882030472
+    "average_game_length": 6.6092053944409725,
+    "win_rate_on_play": 0.5437317004692536
   },
   {
     "expansion": "Cube - Powered",
     "event_type": "TradDraft",
-    "average_game_length": 6.451684004200777,
-    "win_rate_on_play": 0.5399439689273688
+    "average_game_length": 6.451554970576131,
+    "win_rate_on_play": 0.5398169293424832
   },
   {
     "expansion": "OM1",
@@ -2438,14 +2438,14 @@
   {
     "expansion": "TRK",
     "event_type": "PickTwoDraft",
-    "average_game_length": 8.733840248139018,
-    "win_rate_on_play": 0.5401691363787442
+    "average_game_length": 8.734398153930954,
+    "win_rate_on_play": 0.5403004882838288
   },
   {
     "expansion": "TRK",
     "event_type": "PremierDraft",
-    "average_game_length": 8.631385567525944,
-    "win_rate_on_play": 0.5437287403668729
+    "average_game_length": 8.632246221808257,
+    "win_rate_on_play": 0.5435788581729297
   },
   {
     "expansion": "TRK",
@@ -2456,8 +2456,8 @@
   {
     "expansion": "TRK",
     "event_type": "TradDraft",
-    "average_game_length": 8.408628949501203,
-    "win_rate_on_play": 0.5483309443928421
+    "average_game_length": 8.40925424574971,
+    "win_rate_on_play": 0.5484902549906349
   },
   {
     "expansion": "TRK",
@@ -2474,8 +2474,8 @@
   {
     "expansion": "TRK",
     "event_type": "QuickDraft",
-    "average_game_length": 8.582990427722676,
-    "win_rate_on_play": 0.540260214529984
+    "average_game_length": 8.582873058672664,
+    "win_rate_on_play": 0.5402728807206689
   },
   {
     "expansion": "TRK",
